@@ -11,6 +11,23 @@
     @apply flex items-center h-full px-6 gap-2 font-semibold text-gray-600 hover:text-purple-600 hover:bg-gray-100 transition cursor-pointer;
   }
 
+  .table {
+    @apply w-full border-collapse;
+  }
+
+  .avatar {
+    @apply w-10 h-10 rounded-full object-cover;
+  }
+
+  .th {
+    @apply py-3 px-4 border-b border-gray-200 text-left text-sm font-semibold text-gray-600;
+  }
+
+  .td {
+    @apply py-2 px-4 border-b border-gray-200 text-sm text-gray-700;
+  }
+
+
   .animate-fadeIn {
     @apply animate-[fadeIn_0.5s_ease-in-out];
   }
