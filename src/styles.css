@@ -1,3 +1,62 @@
 /* You can add global styles to this file, and also import other style files */
 
 @import "tailwindcss";
+
+@theme {
+  --font-sans: 'TT Norms', ui-sans-serif, system-ui;
+}
+
+@layer components {
+  .nav-link {
+    @apply flex items-center h-full px-6 gap-2 font-semibold text-gray-600 hover:text-purple-600 hover:bg-gray-100 transition cursor-pointer;
+  }
+
+  .animate-fadeIn {
+    @apply animate-[fadeIn_0.5s_ease-in-out];
+  }
+}
+
+
+body {
+  @apply font-sans;
+}
+
+
+@font-face {
+  font-family: 'TT Norms';
+  src: url('/assets/fonts/tt-norms/TTNorms-Regular.woff2') format('woff2'),
+    url('/assets/fonts/tt-norms/TTNorms-Regular.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TT Norms';
+  src: url('/assets/fonts/tt-norms/TTNorms-Medium.woff2') format('woff2'),
+    url('/assets/fonts/tt-norms/TTNorms-Medium.woff') format('woff');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'TT Norms';
+  src: url('/assets/fonts/tt-norms/TTNorms-Bold.woff2') format('woff2'),
+    url('/assets/fonts/tt-norms/TTNorms-Bold.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

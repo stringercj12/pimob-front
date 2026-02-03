@@ -1,0 +1,29 @@
+<div class="w-54 bg-white h-full shadow-blue-300/10 shadow-lg py-10">
+  <div class="flex flex-col items-center justify-center gap-4 p-4">
+    <img src="https://github.com/stringercj12.png" alt="" class="h-24 w-24 rounded-full bg-gray-300" />
+
+    <div class="flex items-center gap-2">
+      <span class="text-lg text-gray-800 font-medium">
+        Jefferson Ferreira
+      </span>
+      >
+    </div>
+  </div>
+  @for (item of menu(); track $index) {
+  <div class="items-center relative flex gap-4 px-4 h-8 hover:bg-gray-200 cursor-pointer">
+    <!-- @if(item.active){ -->
+    <span class="absolute left-0 h-full w-1 rounded bg-blue-600 shadow-[2px_0_6px_rgba(37,99,235,0.6)]"></span>
+    <!-- } -->
+    <i class="ph text-xl" [class]="item.icon"></i>
+    <span class="text-base uppercase font-semibold text-gray-500">
+      {{item.title}}
+    </span>
+  </div>
+  }
+  <div>
+    <i class="ph ph-smiley"></i>
+    <span class="text-base uppercase font-semibold text-gray-500">
+      Log out
+    </span>
+  </div>
+</div>

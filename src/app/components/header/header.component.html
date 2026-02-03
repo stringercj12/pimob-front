@@ -1,0 +1,67 @@
+<header class="h-20 bg-white shadow-md flex items-center px-6">
+  <!-- Logo -->
+  <div class="flex items-center">
+    <h3 class="text-xl font-bold text-purple-600" routerLink="/">
+      PIMOB
+    </h3>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="flex-1 flex justify-center h-full">
+    <ul class="flex h-full">
+      <li class="h-full">
+        <a routerLink="home" routerLinkActive="border-b-2 border-purple-600 text-purple-600"
+          [routerLinkActiveOptions]="{ exact: true }" class="nav-link">
+          <i class="ph ph-house"></i>
+          Home
+        </a>
+      </li>
+
+      <li class="h-full">
+        <a routerLink="/about" routerLinkActive="border-b-2 border-purple-600 text-purple-600" class="nav-link">
+          <i class="ph ph-users"></i>
+          Clientes
+        </a>
+      </li>
+
+      <li class="h-full">
+        <a routerLink="properties" routerLinkActive="border-b-2 border-purple-600 text-purple-600" class="nav-link">
+          <i class="ph ph-building "></i>
+          Imóveis
+        </a>
+      </li>
+
+      <li class="h-full">
+        <a routerLink="/services" routerLinkActive="border-b-2 border-purple-600 text-purple-600" class="nav-link">
+          <i class="ph ph-gear"></i>
+          Configurações
+        </a>
+      </li>
+    </ul>
+  </nav>
+
+  <div class="flex items-center gap-2">
+    <div class="flex items-center gap-2 cursor-pointer hover:bg-gray-100 px-2 py-1 rounded-md transition relative"
+      (click)="notificationsCount.set(0)">
+      <i class="ph ph-bell text-2xl text-gray-600 cursor-pointer hover:text-purple-600 transition"
+        [class.text-red-600]="notificationsCount() > 0"></i>
+      @if(notificationsCount() > 0){
+      <span
+        class="absolute -top-1 right-0.5 animate-bounce bg-red-600 text-white text-xs w-5 h-5 flex items-center justify-center rounded-full font-bold">
+        {{ notificationsCount() }}
+      </span>
+      }
+    </div>
+
+    <div class="flex items-center gap-2 cursor-pointer hover:bg-red-100 px-2 py-1 rounded-md transition ">
+      <i class="ph ph-power text-2xl text-gray-600 cursor-pointer hover:text-red-600 transition"></i>
+    </div>
+
+    <div
+      class="text-gray-600 mr-4 flex items-center gap-2 cursor-pointer hover:bg-gray-100 px-2 py-1 rounded transition">
+      <img src="https://github.com/stringercj12.png" alt="User Avatar" class="w-8 h-8 rounded-full">
+      <span class="text-lg font-medium">Jefferson Ferreira</span>
+      <i class="ph ph-caret-down"></i>
+    </div>
+  </div>
+</header>

@@ -1,0 +1,32 @@
+<div class="flex items-center justify-between mb-6">
+  <h1 class="text-3xl font-bold text-purple-600 mb-6">Imóveis</h1>
+
+  <div>
+    <button class="px-4 py-2 bg-purple-600 text-white rounded hover:bg-purple-700 transition cursor-pointer"
+      (click)="createProperty()">
+      Adicionar Novo Imóvel
+    </button>
+  </div>
+</div>
+
+<div class="grid lg:grid-cols-3 md:grid-cols-2 grid-cols-1 gap-4">
+  @for (item of properties(); track $index) {
+  <app-property [property]="item"></app-property>
+  }
+  @empty {
+  <div class="col-span-3 flex flex-col items-center justify-center mt-50">
+    <h2 class="text-2xl font-regular text-purple-600">
+      Ainda não há imóveis cadastrados.
+    </h2>
+
+    <p class="mt-4">
+      Para começar a gerenciar seus imóveis, clique no botão abaixo para adicionar um novo imóvel ao sistema.
+    </p>
+
+    <button class="mt-6 px-4 py-2 bg-purple-600 text-white rounded hover:bg-purple-700 transition cursor-pointer"
+      (click)="createProperty()">
+      Adicionar Novo Imóvel
+    </button>
+  </div>
+  }
+</div>
